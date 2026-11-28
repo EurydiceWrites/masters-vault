@@ -9,7 +9,7 @@ import json
 # -----------------------------------------------------------------------------
 TEXT_MODEL = "gemini-pro-latest"              # stable alias — always Google's current Pro
 IMAGE_MODEL_QUALITY = "gemini-3-pro-image"    # "Nano Banana Pro" — high fidelity
-IMAGE_MODEL_FAST = "gemini-3.1-flash-image"   # "Nano Banana 2" — quick, for live use
+IMAGE_MODEL_FAST = "gemini-nano-banana-2.1"   # "Nano Banana 2.1" — quick, for live use
 
 
 def get_gemini_client():
