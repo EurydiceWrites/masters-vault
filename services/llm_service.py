@@ -7,7 +7,7 @@ import json
 # MODEL CONFIG — single source of truth. Image generation runs in two gears:
 # QUALITY (high fidelity, slower — for prep) and FAST (quicker — for live use).
 # -----------------------------------------------------------------------------
-TEXT_MODEL = "gemini-pro-latest"              # stable alias — always Google's current Pro
+TEXT_MODEL = "gemini-3.1-pro-preview"         # concrete Pro — the "-latest" alias isn't served for generateContent
 IMAGE_MODEL_QUALITY = "gemini-3-pro-image"    # "Nano Banana Pro" — high fidelity
 IMAGE_MODEL_FAST = "gemini-nano-banana-2.1"   # "Nano Banana 2.1" — quick, for live use
 
