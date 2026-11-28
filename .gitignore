@@ -1,4 +1,10 @@
-
+# Secrets — never commit
 service_account.json
-
 .streamlit/secrets.toml
+
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# Claude Code local tooling
+.claude/
