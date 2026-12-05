@@ -1,8 +1,18 @@
-streamlit
-google-generativeai
-cloudinary
-gspread
-oauth2client
-pandas
-Pillow
-google-genai
+# Pinned to the versions verified working locally (2026-12-05).
+# Removed: google-generativeai (legacy Gemini SDK) and oauth2client (legacy
+# auth) -- nothing in the code imports them. The app uses google-genai for
+# Gemini and google-auth for service-account sign-in.
+
+streamlit==1.52.2
+pandas==2.3.3
+Pillow==12.0.0
+
+# Gemini -- text and image generation
+google-genai==1.52.0
+
+# Google Sheets "Vault" + service-account auth
+gspread==6.2.1
+google-auth==2.41.1
+
+# Image hosting
+cloudinary==1.44.1
